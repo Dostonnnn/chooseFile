@@ -1,0 +1,72 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+body {
+  background-color: blanchedalmond;
+}
+.box {
+  position: relative;
+  width: 90%;
+  margin: 100px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 50px;
+}
+.title {
+  padding: 10px 30px;
+  background-color: brown;
+  color: blanchedalmond;
+  border-radius: 10px;
+}
+.input {
+  color: blanchedalmond;
+  padding: 15px 30px;
+  background-color: brown;
+  border-radius: 10px;
+}
+output {
+  width: 90%;
+  margin: auto;
+  min-height: 150px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  position: relative;
+  border-radius: 5px;
+}
+
+output .image {
+  height: 200px;
+  border-radius: 10px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  position: relative;
+}
+
+output .image img {
+  height: 100%;
+  width: 100%;
+}
+
+output .image span {
+  position: absolute;
+  top: -4px;
+  right: 4px;
+  cursor: pointer;
+  font-size: 30px;
+  color: brown;
+}
+
+output .image span:hover {
+  opacity: 0.8;
+}
+
+output .span--hidden {
+  visibility: hidden;
+}
